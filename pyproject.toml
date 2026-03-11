@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "imageflare"
-version = "1.0.0"
+version = "1.0.1"
 description = "CLI tool for image editing and generation via Cloudflare Workers AI"
 readme = "README.md"
 requires-python = ">=3.8"

@@ -16,7 +16,7 @@ from PIL import Image as PILImage
 
 from . import config as cfg
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 
 # ---------------------------------------------------------------------------
